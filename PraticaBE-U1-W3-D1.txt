@@ -1,0 +1,6 @@
+SELECT * FROM clienti WHERE nome LIKE 'Mario'
+SELECT nome, cognome FROM clienti WHERE anno_di_nascita = 1982
+SELECT COUNT(numero_fattura) AS quante_sono FROM fatture WHERE iva = 20
+SELECT * FROM prodotti WHERE EXTRACT(YEAR FROM data_attivazione) = 2017 AND (in_produzione IS NOT NULL OR in_commercio = TRUE)
+SELECT f.*, c.* FROM fatture f JOIN clienti c ON f.id_cliente = c.id WHERE f.importo < 1000
+
